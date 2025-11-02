@@ -1,0 +1,5 @@
+NAME: VehicleDataset
+N_POINTS: 2048
+DATA_ROOT: /mnt/zyc_wzh/dyn_merged_final_1
+CSV_PATH: /mnt/zyc_wzh/piontTr/data_preparation/unique_id_statistics.csv
+TARGET_LABELS: ['Car', 'Suv', 'Truck', 'Bus']

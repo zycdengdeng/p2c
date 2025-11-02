@@ -1,0 +1,27 @@
+# P2C 车辆点云补全推理配置
+# 使用预训练权重对真实车辆点云进行补全
+
+dataset: {
+  test: {
+    _base_: cfgs/dataset_configs/Vehicle.yaml
+  }
+}
+
+model: {
+  NAME: P2C,
+  num_group: 64,
+  group_size: 32,
+  mask_ratio: [20, 40, 4],
+  feat_dim: 1024,
+  n_points: 2048,
+  shape_recon_weight: 1,
+  shape_matching_weight: 1000,
+  latent_weight: 0.1,
+  nbr_ratio: 2.0,
+  support: 16,
+  neighborhood_size: 32,
+  manifold_weight: 0.01
+}
+
+total_bs: 1
+consider_metric: CDL2

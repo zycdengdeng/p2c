@@ -4,3 +4,4 @@ import datasets.EPNDataset
 import datasets.ScanNetDataset
 import datasets.EPNCompleteDataset
 import datasets.PCNCompleteDataset
+import datasets.VehicleDataset
